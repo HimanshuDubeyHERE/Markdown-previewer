@@ -36,4 +36,4 @@ npm run dev
 ```
 
 ---
-*Maintained by the engineering team. Released under the MIT License.*
+*Maintained by authur.*
